@@ -47,6 +47,27 @@ Original research, attack walkthroughs, and CTF solutions written along the way.
 - [NahamCon CTF 2023](Topic31/NahamconCTF/)
 - [DoH CTF — Qualifying Round](Topic31/DoHCTF/)
 - [DoH CTF — CyberStarters Finals](Topic31/DoHCTF/Finals/)
+- [CyberSOC Africa CTF — JA4 Bot Protection](Topic31/CyberSocCTF/) — from the challenge creator's side.
+- [UrchinSec CTF](Topic31/UrchinSec/) and [UrchinSec CTF 2024](Topic31/UrchinSec2024/) — cryptography.
+- [CyberTalents — Reverse Engineering With Z3](Topic31/CyberTalents/)
+- [LFSR — Recovering the Register With Berlekamp–Massey](Topic39/LFSR/) — solve script.
+- [XORXOR — Crypto Challenge](Topic31/Crypto1/) — solve script.
+- [Authenticator — JWT Cracking and 6-Digit OTP Brute Force](Topic31/Authenticator/) — short notes.
+- [Open Port With Authentication — Wordlist Brute Force](Topic31/Port_Brute/) — short notes.
+
+#### pwn.college Advent of Pwn — Day by Day
+
+- [Day 1](Topic31/AdventOfPWN/Day1/) — the Naughty-or-Nice list, byte by byte.
+- [Day 2](Topic31/AdventOfPWN/Day2/)
+- [Day 3](Topic31/AdventOfPWN/Day3/) — shell script and process niceness.
+- [Day 4](Topic31/AdventOfPWN/Day4/) — eBPF.
+- [Day 5](Topic31/AdventOfPWN/Day5/) — seccomp sandbox.
+- [Day 6](Topic31/AdventOfPWN/Day6/) — blockchain.
+- [Day 7](Topic31/AdventOfPWN/Day7/) — decoding a layered payload.
+- [Day 8](Topic31/AdventOfPWN/Day8/)
+- [Day 9](Topic31/AdventOfPWN/Day9/) — MMIO loader.
+- [Day 10](Topic31/AdventOfPWN/Day10/) — seccomp syscall restriction.
+- [Day 12](Topic31/AdventOfPWN/Day12/) — automated solving with angr.
 
 ## Topics and Vulnerabilities
 
