@@ -11,6 +11,43 @@ This program is aimed at teaching young and aspiring hackers the skills they nee
 
 Use the search bar at the top (or press <kbd>K</kbd>) to jump to any topic. You can also filter the list below as you type.
 
+## Featured Writeups
+
+Original research, attack walkthroughs, and CTF solutions written along the way.
+
+### Hardware and Fault Injection
+
+- [Voltage Fault Injection With Faultier Hextree](Topic85/Fault%20Injection) — crowbar voltage glitching of a running CPU, searching glitch delay and pulse width to corrupt a check and reveal a hidden flag.
+
+### Web and Application Security
+
+- [How We Got Admin Tokens via Insecure PostMessage](Topic64/WriteUp/insecure-postmessage) — missing origin validation in cross-origin messaging, from discovery to proof of concept.
+- [How I Stopped Everyone Without a Web Browser (Bots) From Accessing the CTF Web App](Topic31/CyberSocCTF/) — JA4 TLS fingerprinting with HAProxy and Django.
+- [Flutter SSL Pinning Bypass Using Frida](Topic30/SSL_Bypass_Flutter) — finding the certificate-verification routine by function pattern matching.
+
+### Cryptography
+
+- [Padding Oracle Attack on AES CBC](Topic39/PaddingOracle/) — how the attack works, with a fresh implementation.
+- [Breaking Repeating XOR Encryption Using Rust](Topic39/Break_XOR/) — recovering the key and plaintext from ciphertext alone.
+- [UrchinSec CTF — RSA and Fermat's Factorization](Topic31/UrchinSec/) — three crypto challenges.
+- [UrchinSec CTF 2024 — Knapsack and Shared-Factor RSA](Topic31/UrchinSec2024/) — two medium crypto challenges.
+
+### Binary Exploitation and Reverse Engineering
+
+- [ROP Challenge Walkthrough](Topic71/README.html) — two-stage exploit: leak libc, then call `system("/bin/sh")`.
+- [pwn.college Advent of Pwn](Topic31/AdventOfPWN/) — writeups for the daily challenges.
+- [Solving a Password Check With Z3](Topic31/CyberTalents/) — CyberTalents reverse-engineering challenge.
+
+### AI Security
+
+- [AI Evasion — Adversarial Images](Topic93/AI%20Evasion/README.html) — SPSA attack that makes MobileNet see a frog in a dog picture with 99.6% confidence.
+
+### CTF Writeups
+
+- [NahamCon CTF 2023](Topic31/NahamconCTF/)
+- [DoH CTF — Qualifying Round](Topic31/DoHCTF/)
+- [DoH CTF — CyberStarters Finals](Topic31/DoHCTF/Finals/)
+
 ## Topics and Vulnerabilities
 
 <input
